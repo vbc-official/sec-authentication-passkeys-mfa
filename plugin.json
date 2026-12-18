@@ -1,0 +1,17 @@
+{
+  "name": "sec-authentication-passkeys-mfa",
+  "displayName": "Modern Passwordless Auth with WebAuthn Passkeys and TOTP MFA (Xác thực không mật khẩu hiện đại với WebAuthn Passkeys và TOTP MFA)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-authentication-passkeys-mfa",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Modern Passwordless Auth with WebAuthn Passkeys and TOTP MFA | Xác thực không mật khẩu hiện đại với WebAuthn Passkeys và TOTP MFA - Thiết kế và triển khai xác thực chống phishing bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-authentication-passkeys-mfa (Xác thực không mật khẩu hiện đại với WebAuthn Passkeys và TOTP MFA) to my current task",
+    "Validate inputs and checklist for sec-authentication-passkeys-mfa"
+  ]
+}
